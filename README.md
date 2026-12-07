@@ -17,7 +17,7 @@ Ngày kiểm tra truy cập: **07/12/2026**. Ưu tiên bài tiếng Việt, ngu�
 | [TikTok Shop Vietnam Summit 2026 — Tổng kết kết quả 2025](https://newsroom.tiktok.com/tiktok-shop-summit-vietnam-2026?lang=vi-VN) | Nguồn doanh nghiệp tự công bố về hoạt động tại Việt Nam. Dùng để trình bày góc nhìn của nền tảng. |
 | [Baxter & Jack (2008) — Thiết kế nghiên cứu tình huống](https://nsuworks.nova.edu/tqr/vol13/iss4/2/) | Xác định đơn vị phân tích, ranh giới ca và cách đối chiếu phỏng vấn, chứng từ, quan sát và tài liệu nền tảng. |
 
-### Tình huống công khai để em chọn
+### Tình huống công khai để chọn
 
 | Tình huống | Phần có thể khai thác | Dữ liệu cần thêm nếu dùng cho cả bài |
 | --- | --- | --- |
